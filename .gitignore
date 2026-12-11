@@ -1,0 +1,27 @@
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Large datasets and generated data
+data/raw/
+data/processed/
+
+# Generated outputs
+outputs/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

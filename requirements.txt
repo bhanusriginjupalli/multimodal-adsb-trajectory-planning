@@ -1,0 +1,68 @@
+# Core Python & Data
+numpy
+pandas
+scipy
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+plotly
+folium
+
+# Jupyter
+jupyter
+ipykernel
+notebook
+
+# Deep Learning
+torch
+torchvision
+torchaudio
+torch-geometric
+
+# Geospatial
+geopandas
+pyproj
+shapely
+
+# Backend / API
+fastapi
+uvicorn
+requests
+python-dotenv
+
+# Frontend
+streamlit
+streamlit-folium
+
+# Experiment Tracking
+tensorboard
+
+# Configuration
+pyyaml
+
+# Testing
+pytest
+# Core scientific computing
+numpy
+pandas
+scipy
+scikit-learn
+
+# Deep learning
+torch
+torch-geometric
+
+# Data processing and visualization
+matplotlib
+seaborn
+plotly
+
+# Notebooks
+jupyter
+ipykernel
+
+# Configuration and testing
+pyyaml
+pytest
